@@ -47,11 +47,11 @@ The repositories below are portfolio projects and technical assignments, not com
 
 ## Featured projects
 
-These are independent portfolio projects and technical assignments, not commercial products.
+These are independent portfolio projects and technical assignments, not commercial products or representations of client work.
 
 ### AI Agent Orchestration & Controlled Execution Showcase
 
-[GitHub repository](https://github.com/Vimpil/ai-agent-orchestration-showcase)
+### [ai-agent-orchestration-showcase](https://github.com/Vimpil/ai-agent-orchestration-showcase)
 
 An experimental local AI coding-agent orchestration environment built around a Rust orchestration core, OpenCode, and local LLM infrastructure.
 
@@ -62,12 +62,7 @@ An experimental local AI coding-agent orchestration environment built around a R
 - Added a Bubblewrap-based autonomous execution path with a disposable workspace, restricted network access, and controlled Git operations.
 - Documented execution boundaries, architectural decisions, verification status, and known limitations.
 
-The project explores controlled and verifiable AI-assisted software engineering workflows. It is an experimental showcase, not a production-ready security platform.
-
-### [mariadb-query-optimization-lab](https://github.com/Vimpil/mariadb-query-optimization-lab)
-
-
-These are independent portfolio projects and technical assignments, not commercial products.
+The project explores controlled and verifiable AI-assisted software engineering workflows. It is an experimental showcase, not a production-ready security platform
 
 ### [mariadb-query-optimization-lab](https://github.com/Vimpil/mariadb-query-optimization-lab)
 
