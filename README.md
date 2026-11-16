@@ -49,7 +49,6 @@ The repositories below are portfolio projects and technical assignments, not com
 
 These are independent portfolio projects and technical assignments, not commercial products or representations of client work.
 
-### AI Agent Orchestration & Controlled Execution Showcase
 
 ### [ai-agent-orchestration-showcase](https://github.com/Vimpil/ai-agent-orchestration-showcase)
 
