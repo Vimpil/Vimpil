@@ -19,7 +19,6 @@ I work from Podgorica, Montenegro, as GitByte. I am open to remote contracts and
 | Repository | What it is |
 |---|---|
 | [order-management-api-symfony](https://github.com/Vimpil/order-management-api-symfony) | Technical assignment. Symfony 7.2, XML order import, price lookup with a fallback, Manticore Search |
-| [laravel-vue-dashboard](https://github.com/Vimpil/laravel-vue-dashboard) | Technical assignment. Laravel and Vue |
 | [ai-agent-orchestration-showcase](https://github.com/Vimpil/ai-agent-orchestration-showcase) | My setup for local coding agents, built on [local-llm-loop](https://github.com/softwarewrighter/local-llm-loop) and [local-coder](https://github.com/gmarland/local-coder) by other authors |
 | [privacy-ai-gateway](https://github.com/Vimpil/privacy-ai-gateway) | Experiment. Chat with a local language model. The server can read the messages |
 | [eth-wallet-dashboard](https://github.com/Vimpil/eth-wallet-dashboard) | Small React page for an Ethereum wallet |
