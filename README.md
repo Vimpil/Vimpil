@@ -11,7 +11,7 @@ Based in Montenegro · Open to remote roles
 - **API integrations:** connecting systems through REST and SOAP APIs, including payment integrations, external services and authentication with OAuth/JWT.
 - **SQL performance:** analyzing and optimizing slow queries in MySQL and MariaDB using `EXPLAIN`. At Colnect, this included complex joins, temporary tables and `UNION ALL`.
 - **Existing systems:** debugging production code, investigating integration issues and improving reliability through incremental changes.
-- **Backend processes:** working with scheduled jobs, asynchronous operations, retries and idempotency in integration workflows.
+- **Backend processes:** background work, and messages that arrive late or more than once.
 
 Main tools: PHP, Symfony, MySQL / MariaDB, PostgreSQL, Docker, Nginx, Linux, Git, PHPUnit and CI/CD. Additional experience with Laravel, Yii, Redis, React, Angular and TypeScript.
 
@@ -19,7 +19,7 @@ Main tools: PHP, Symfony, MySQL / MariaDB, PostgreSQL, Docker, Nginx, Linux, Git
 
 **Independent B2B developer · September 2017–present**
 
-Independent software development for clients and personal projects. Some commercial work is covered by NDA and is described only at a general technical level.
+Independent software development for clients and personal projects.
 
 **Instant Pickup Delivery · 2019–2020**
 
@@ -32,10 +32,6 @@ Symfony backend development and MariaDB query optimization. Investigated slow da
 **OneBrain AI · 2023**
 
 Internship involving React development and real-time data synchronization.
-
-**NDA-covered backend and admin development**
-
-Part-time development and maintenance of an existing backend and administration system. Work included PHP backend functionality, WebSocket-based payment workflows, scheduled jobs, retries, idempotency, caching, CI/CD and an Angular administration interface.
 
 **Additional experience**
 
