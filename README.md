@@ -8,6 +8,8 @@ I work from Podgorica, Montenegro, as GitByte. I am open to remote contracts and
 
 ## Start here
 
+**[garden-office-migration](https://github.com/Vimpil/garden-office-migration)**: an old PHP application replaced page by page, with a database change while the old and the new code are both writing. Demonstration.
+
 **[migration-rehearsal](https://github.com/Vimpil/migration-rehearsal)**: tries a MySQL or MariaDB schema change on a throwaway server and reports what it blocks, breaks and loses. Its answers about waiting were compared with measured runs, which could judge 53 of 100 cases and agreed in those. Demonstration.
 
 **[mariadb-query-optimization-lab](https://github.com/Vimpil/mariadb-query-optimization-lab)**: common SQL advice, tested on 2 million invented orders. One index took a query from 4,147.6 ms to 72.6 ms. Other advice made things slower, and those results are there too.
